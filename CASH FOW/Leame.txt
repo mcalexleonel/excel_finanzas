@@ -1,0 +1,3 @@
+Es posible escuchar el audio en un reproductor de cd normal (cualquier minicomponente o similar con reproductor de CD)
+solo inserte el cd en el aparato(minicomponente)
+
